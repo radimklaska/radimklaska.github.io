@@ -127,7 +127,7 @@ projects:
         tagline: "Home Assistant integration reading battery data from VESC controllers."
 
       - title: Drupal on Active24
-        link: https://github.com/radimklaska/active24_drupal
+        link: https://github.com/radimklaska/active-drupal
         tagline: "GitHub Actions deployment pipeline for Drupal on Active24 / Websupport hosting - per-branch preview environments, backups, restore and sync."
 
       - title: Drupal.cz
