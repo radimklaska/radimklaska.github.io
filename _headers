@@ -1,0 +1,9 @@
+# Cloudflare Workers static assets headers.
+# Jekyll copies this file into _site (see `include` in _config.yml); it is not
+# served as a page.
+
+# Unlinked plain-text snippet: enable SSH on a fresh Ubuntu, authorize my GitHub key.
+# The file has no extension, so its type has to be set here.
+/ssh
+  Content-Type: text/plain; charset=utf-8
+  X-Robots-Tag: noindex
