@@ -8,7 +8,7 @@ url: 'https://klaska.net'
 # disabling since we are using a custom domain
 #baseurl: '/online-cv'
 
-include: [".well-known", "_redirects"]
+include: [".well-known", "_redirects", "_headers"]
 
 description: Drupal geek since 5.4 (It was 2007, right?)
 # Style will be applied only after restarting the build or serve. Just choose one of the options.

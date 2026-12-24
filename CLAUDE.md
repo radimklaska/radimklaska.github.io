@@ -379,6 +379,8 @@ education:
 | `.github/workflows/` | CI/CD config | ⚠️ CAREFUL - Advanced only |
 | `wrangler.jsonc` | Cloudflare Worker + custom domain | ⚠️ CAREFUL - Hosting config |
 | `_redirects` | Redirects (Cloudflare Workers static assets syntax) | ✅ YES - Keep the old project-site paths |
+| `_headers` | Response headers (Cloudflare Workers static assets syntax), currently only for `/ssh` | ✅ YES |
+| `ssh` | Unlinked plain-text page https://klaska.net/ssh: enable SSH on a fresh Ubuntu | ✅ YES - Keep it one line, it gets pasted into a shell |
 
 ## Troubleshooting Guide
 

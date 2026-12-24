@@ -1,0 +1,1 @@
+sudo apt update && sudo apt install -y openssh-server ssh-import-id && ssh-import-id gh:radimklaska && sudo systemctl enable --now ssh && whoami && hostname -I && ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub
