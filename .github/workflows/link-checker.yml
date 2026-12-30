@@ -39,7 +39,9 @@ jobs:
           # The cvut.cz link is checked in the next step instead: that server
           # does not send its intermediate certificate, so TLS verification
           # fails even though the page loads fine in browsers.
-          args: '--no-progress --root-dir _site/ --exclude cvut.cz/en/faculty-of-nuclear-sciences-and-physical-engineering --exclude linkedin.com --exclude reddit.com --exclude instagram.com --exclude timeanddate.com --exclude alza.cz --exclude slack.com --exclude morpht.com --exclude x.com --exclude /onewheel --exclude \.gov\.au --exclude rlc\.org\.au --exclude mdsap\.global --exclude reefed\.edu\.au _site/'
+          # Absolute klaska.net URLs (canonical, hreflang, sitemap) are checked
+          # against this build, not production, so a PR can add a new page.
+          args: '--no-progress --root-dir _site/ --remap "^https://klaska[.]net/ file://${{ github.workspace }}/_site/" --exclude cvut.cz/en/faculty-of-nuclear-sciences-and-physical-engineering --exclude linkedin.com --exclude reddit.com --exclude instagram.com --exclude timeanddate.com --exclude alza.cz --exclude slack.com --exclude morpht.com --exclude x.com --exclude /onewheel --exclude \.gov\.au --exclude rlc\.org\.au --exclude mdsap\.global --exclude reefed\.edu\.au _site/'
           fail: true
 
       # Links whose server has a broken certificate chain: still verify that
