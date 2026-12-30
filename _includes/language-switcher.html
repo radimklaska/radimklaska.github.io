@@ -1,0 +1,8 @@
+{%- comment -%} Flags above the photo. Shown only on pages that list `translations` in their front matter. {%- endcomment -%}
+{%- if page.translations -%}
+{%- assign current = page.lang | default: "en" -%}
+<nav class="language-switcher" aria-label="{{ data.ui.language_switcher }}">
+  <a href="{{ page.translations.cs }}" lang="cs" hreflang="cs" title="Česky"{% if current == "cs" %} aria-current="page"{% endif %}><img src="{{ site.baseurl }}/assets/images/flags/cs.svg" alt="Česky" width="30" height="20"></a>
+  <a href="{{ page.translations.en }}" lang="en" hreflang="en" title="English"{% if current == "en" %} aria-current="page"{% endif %}><img src="{{ site.baseurl }}/assets/images/flags/en.svg" alt="English" width="30" height="20"></a>
+</nav>
+{%- endif -%}

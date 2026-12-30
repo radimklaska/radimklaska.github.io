@@ -1,4 +1,4 @@
-{% assign references = site.data.data.references %}
+{% assign references = data.references %}
 {% if references %}
 <section class="section references-section" id="references">
   <h2 class="section-title">
@@ -19,17 +19,17 @@
   <div class="item">
     {% if item.image %}
     <div class="reference-image">
-      <img src="{{ site.baseurl }}/assets/images/references/{{ item.image }}" alt="Screenshot of {{ item.title }}" width="640" height="400" loading="lazy">
+      <img src="{{ site.baseurl }}/assets/images/references/{{ item.image }}" alt="{{ data.ui.screenshot_of }} {{ item.title }}" width="640" height="400" loading="lazy">
     </div>
     {% endif %}
     <div class="reference-body">
       <h3 class="reference-title">{{ item.title }}</h3>
       {% if item.client %}<div class="reference-client">{{ item.client }}</div>{% endif %}
-      {% if item.my_role %}<p class="reference-role"><strong>My part:</strong> {{ item.my_role }}{% if item.credit %} <a href="{{ item.credit }}" target="_blank" rel="noopener">Credited on drupal.org</a>.{% endif %}</p>{% endif %}
+      {% if item.my_role %}<p class="reference-role"><strong>{{ data.ui.my_part }}</strong> {{ item.my_role }}{% if item.credit %} <a href="{{ item.credit }}" target="_blank" rel="noopener">{{ data.ui.credited }}</a>.{% endif %}</p>{% endif %}
       {% if item.summary %}<p class="reference-summary">{{ item.summary }}</p>{% endif %}
       {% if item.award %}<p class="reference-award"><i class="fas fa-trophy"></i> {{ item.award }}</p>{% endif %}
       <ul class="reference-links list-inline">
-        {% if item.site %}<li class="list-inline-item"><a href="{{ item.site }}" target="_blank" rel="noopener">Live site</a></li>{% endif %}
+        {% if item.site %}<li class="list-inline-item"><a href="{{ item.site }}" target="_blank" rel="noopener">{{ data.ui.live_site }}</a></li>{% endif %}
         {% for source in item.sources %}
         <li class="list-inline-item"><a href="{{ source.link }}" target="_blank" rel="noopener">{{ source.title }}</a></li>
         {% endfor %}

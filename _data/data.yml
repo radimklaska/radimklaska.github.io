@@ -1,6 +1,39 @@
 #
+# English content (default). The Czech front page has its own copy in cs.yml:
+# when a fact changes here, change it there too.
+#
 # Be aware that even a small syntax error here can lead to failures in output.
 #
+
+# Labels used by the templates (Czech counterparts are in cs.yml).
+ui:
+    language_switcher: Language
+    profile_picture: profile picture
+    education: Education
+    experiences: Experiences
+    interests: Interests
+    languages: Languages
+    contact: Contact
+    verify: Verify
+    code: Code
+    social: Social
+    support: Support
+    time_zone: Time zone
+    ssh_key: SSH key
+    gpg_key: GPG key
+    more_support: More ways to support
+    screenshot_of: Screenshot of
+    my_part: "My part:"
+    credited: Credited on drupal.org
+    live_site: Live site
+    business_info: Business info
+    business_id: Business ID
+    no_vat: Non-payer of VAT.
+    office_address: Office address
+    office_note: (shipping address & visits)
+    billing_address: Billing address
+    bank_account: Business bank account (CZK)
+    country: Czech Republic
 
 sidebar:
     education: False
@@ -495,6 +528,31 @@ references:
       - title: Australian Hydrographic Office
         note: security updates (2026)
         link: https://new.drupal.org/case-study/new-resources-library-for-australian-hydrographic-office
+
+czda:
+    title: Czech Drupal Association
+    intro: >
+      Czech Drupal Association is a non-profit aiming to promote Drupal in the Czech Republic and support the existing community
+      mainly by providing free training, organizing community meetups and bigger events like drupal camps.
+    summary: |
+      <p>I'm a founding member and a Chairman of the Czech Drupal Association. Trying to spark the local community again.
+      We organize all local events together with the much-needed help of my friends Miro, Martin and Petr.
+      I was also one of the main organizers of <a href="https://web.archive.org/web/20161127094918/http://www.drupalironcamp.com/" target="_blank" rel="noopener">Drupal Iron Camp</a>,
+      <a href="https://web.archive.org/web/20190826043131/https://drupalcs.camp/" target="_blank" rel="noopener">Drupal CS camp</a>
+      and I volunteered at a number of <a href="https://events.drupal.org/" target="_blank" rel="noopener">DrupalCons</a>.</p>
+      <p>More information: <a href="https://www.drupal.cz/assoc">https://www.drupal.cz/assoc</a></p>
+
+onewheel:
+    title: Reverse engineering OneWheels
+    intro: >
+      OneWheel XR is a super cool personal electric vehicle, but the manufacturer support is weak.
+    summary: |
+      <p>The manufacturer is actively obfuscating and locking down the internals to prevent aftermarket upgrades and
+      refusing to sell replacement parts. I like the product and these limitations got in the way.
+      I was able to accumulate a lot of technical details about the product. My biggest achievement is reading and decompiling the BMS firmware.
+      I was not the first to do it, but I figured it out myself and documented the process.</p>
+      <p>I'm also one of the few people able to repair OneWheels in Europe.</p>
+      <p>You can find more info on my site: <a href="https://onewheel.klaska.net/">https://onewheel.klaska.net</a></p>
 
 support:
     title: Support

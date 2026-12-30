@@ -18,6 +18,12 @@
 /ow-breaker                              https://owie-flashingtool.klaska.net/ 301
 /ow-breaker/                             https://owie-flashingtool.klaska.net/ 301
 
+# Czech version: paths are case-sensitive, /cz/ is the real one.
+/CZ                                      /cz/ 301
+/CZ/                                     /cz/ 301
+/cs                                      /cz/ 301
+/cs/                                     /cz/ 301
+
 # Everything below the former project-site paths, keeping the rest of the path.
 /onewheel/*                              https://onewheel.klaska.net/:splat 301
 /owie-flashingtool/*                     https://owie-flashingtool.klaska.net/:splat 301

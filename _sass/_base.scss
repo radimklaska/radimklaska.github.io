@@ -82,6 +82,25 @@ p {
         margin-bottom: 15px;
     }
 
+    .language-switcher {
+        margin-bottom: 15px;
+        a {
+            display: inline-block;
+            margin: 0 4px;
+            padding: 2px;
+            border-bottom: 2px solid transparent;
+            opacity: 0.6;
+            &:hover, &:focus, &[aria-current] {
+                opacity: 1;
+            }
+            &[aria-current] {
+                border-bottom-color: #fff;
+            }
+        }
+        img {
+            display: block;
+        }
+    }
     .avatar {
         //used for profile image
         max-width: 120px;
