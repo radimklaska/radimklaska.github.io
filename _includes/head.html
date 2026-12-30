@@ -11,8 +11,15 @@
   {% endif%}
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="{{ site.description |default: "A beautiful
+  <meta name="description" content="{{ data.ui.description | default: site.description | default: "A beautiful
   Jekyll theme for creating resume" }}">
+
+  {% if page.translations %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ page.translations.en | absolute_url }}">
+  <link rel="alternate" hreflang="cs" href="{{ page.translations.cs | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ page.translations.en | absolute_url }}">
+  {% endif %}
 
   <!-- Favicon -->
   <link rel="shortcut icon" href="/favicon.ico">

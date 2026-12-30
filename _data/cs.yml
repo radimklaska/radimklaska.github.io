@@ -1,0 +1,77 @@
+# Czech content of the front page (/cz/). Same structure as data.yml, which holds
+# the English original: when a fact changes there, change it here too.
+
+ui:
+    description: Drupal vývojář od verze 5.4 (to byl rok 2007, že?)
+    language_switcher: Jazyk
+    profile_picture: profilová fotka
+    education: Vzdělání
+    experiences: Pracovní zkušenosti
+    interests: Zájmy
+    languages: Jazyky
+    contact: Kontakt
+    verify: Ověření
+    code: Kód
+    social: Sociální sítě
+    support: Podpora
+    time_zone: Časové pásmo
+    ssh_key: SSH klíč
+    gpg_key: GPG klíč
+    more_support: Další možnosti podpory (anglicky)
+    screenshot_of: "Snímek webu:"
+    my_part: "Moje role:"
+    credited: Uvedeno na drupal.org
+    live_site: Web
+    business_info: Fakturační údaje
+    business_id: IČO
+    no_vat: Neplátce DPH.
+    office_address: Kancelář
+    office_note: (doručovací adresa a návštěvy)
+    billing_address: Fakturační adresa
+    bank_account: Firemní účet (CZK)
+    country: Česká republika
+
+sidebar:
+    education: False
+    business: True
+
+    name: Radim Klaška
+    tagline: Drupal backend vývojář, bezpečnost, DevOps, hardwarový kutil
+    avatar: radimklaska.jpg
+
+    languages:
+      - idiom: Čeština
+        level: rodný jazyk
+
+      - idiom: Angličtina
+        level: pracovní úroveň
+
+tldr:
+    title: Ve zkratce
+    summary: |
+      Stavím weby na **Drupalu** podle osvědčených postupů. Stojí na spolehlivých **CI/CD pipelines**, rychlých **bezpečnostních** aktualizacích
+      a automatických testech a chrání je granulární **cache**. Vedle toho se hodně věnuji **domácí automatizaci**, práci s **hardwarem** všeho druhu
+      (a jeho opravám), a to daleko za hranice **IoT**, a jako koníčku i **fyzické bezpečnosti**.
+
+career-profile:
+    title: Profil
+    summary: |
+      S počítači pracuji zhruba od roku 2000 a weby vyvíjím od roku 2004.
+      Drupal jsem objevil v době verzí 4.7 / 5.4 (2007) a už jsem u něj zůstal.
+
+      Díky práci pro různé klienty jsem nasbíral spoustu zkušeností se stavbou webů, programováním, tvorbou šablon, DevOps i správou linuxových serverů.
+      Později jsem pracoval na velkých webech jako backend vývojář a technický vedoucí a postupně se přesunul k bezpečnosti, automatizaci aktualizací a testování,
+      DevOps a CI/CD: starám se o to, aby desítky drupalových webů byly záplatované, aktuální a připravené k nasazení, a zasahuji, když se něco rozbije.
+
+      Patřím také k předním členům české drupalové komunity a jsem předsedou
+      Asociace pro Drupal.
+
+      Baví mě osvědčené postupy a rád objevuji nová elegantní řešení.
+      Jsem nadšenec do open source, dlouholetý uživatel Linuxu a hardwarový kutil. To mě přivedlo k řadě zajímavých odboček:
+      k reverznímu inženýrství elektrických vozítek, návrhu plošných spojů a propojování všeho možného do Home Assistantu.
+      Poslední dobou také stavím nástroje pro AI agenty, které automatizují nudné části vývoje.
+
+      Čtěte dál...
+
+footer: >
+  <i class="fas fa-cookie-bite"></i> Žádné cookies! <a href="https://www.youtube.com/watch?v=gYwf_HvnBhA" target="_blank">Může obsahovat stopy ořechů.</a> | i<sup>2</sup> keeping it real | Design: <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>

@@ -1,5 +1,5 @@
 <div class="contact-container container-block">
-  <h3 class="container-block-title">Contact</h3>
+  <h3 class="container-block-title">{{ data.ui.contact }}</h3>
   <ul class="list-unstyled contact-list">
     <li class="email"><i class="fas fa-envelope"></i>
       <a href="mailto:radim@klaska.net">radim@klaska.net</a>
@@ -20,23 +20,23 @@
       <a href="http://klaska.net">www.klaska.net</a>
     </li>
     <li class="timezone"><i class="far fa-clock"></i>
-      <a href="https://www.timeanddate.com/time/zone/czech-republic/prague" target="_blank">Time zone</a>
+      <a href="https://www.timeanddate.com/time/zone/czech-republic/prague" target="_blank">{{ data.ui.time_zone }}</a>
     </li>
   </ul>
   <br>
 
-  <h3 class="container-block-title">Verify</h3>
+  <h3 class="container-block-title">{{ data.ui.verify }}</h3>
   <ul class="list-unstyled contact-list">
     <li class="sshkey"><i class="fas fa-key"></i>
-      <a href="https://github.com/radimklaska.keys" target="_blank">SSH key</a>
+      <a href="https://github.com/radimklaska.keys" target="_blank">{{ data.ui.ssh_key }}</a>
     </li>
     <li class="gpgkey"><i class="fas fa-fingerprint"></i>
-      <a href="https://github.com/radimklaska.gpg" target="_blank">GPG key</a>
+      <a href="https://github.com/radimklaska.gpg" target="_blank">{{ data.ui.gpg_key }}</a>
     </li>
   </ul>
   <br>
 
-  <h3 class="container-block-title">Code</h3>
+  <h3 class="container-block-title">{{ data.ui.code }}</h3>
   <ul class="list-unstyled contact-list">
     <li class="drupal"><i class="fab fa-drupal"></i>
       <a href="https://www.drupal.org/u/radimklaska" target="_blank">Drupal.org</a>
@@ -50,7 +50,7 @@
   </ul>
   <br>
 
-  <h3 class="container-block-title">Social</h3>
+  <h3 class="container-block-title">{{ data.ui.social }}</h3>
   <ul class="list-unstyled contact-list">
     <li class="trailbus"><i class="fas fa-shuttle-van"></i>
       <a href="https://trailbus.eu" target="_blank">Trailbus.eu</a>
@@ -76,7 +76,7 @@
   </ul>
   <br>
 
-  <h3 class="container-block-title">Support</h3>
+  <h3 class="container-block-title">{{ data.ui.support }}</h3>
   <ul class="list-unstyled contact-list">
     <li class="githubsponsors"><i class="far fa-heart"></i>
       <a href="https://github.com/sponsors/radimklaska" target="_blank">GitHub Sponsors</a>
@@ -85,7 +85,7 @@
       <a href="https://www.paypal.me/radimklaska" target="_blank">PayPal.me</a>
     </li>
     <li class="support"><i class="fas fa-hand-holding-heart"></i>
-      <a href="/support/">More ways to support</a>
+      <a href="/support/">{{ data.ui.more_support }}</a>
     </li>
   </ul>
 </div><!--//contact-container-->

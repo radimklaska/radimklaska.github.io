@@ -1,0 +1,5 @@
+{%- comment -%}
+Sets `data` to the content file of the page's language (front matter `lang`, default en).
+Templates read content from `data`, so one set of templates serves both languages.
+{%- endcomment -%}
+{%- if page.lang == "cs" -%}{%- assign data = site.data.cs -%}{%- else -%}{%- assign data = site.data.data -%}{%- endif -%}

@@ -1,10 +1,12 @@
-{% assign sidebar = site.data.data.sidebar %}
+{% assign sidebar = data.sidebar %}
 <div class="sidebar-wrapper">
 
   <div class="profile-container">
 
+    {% include language-switcher.html %}
+
     {% if sidebar.name %}
-    <img class="avatar" src="{{ site.baseurl }}/assets/images/{{ sidebar.avatar }}" alt="profile picture" />
+    <img class="avatar" src="{{ site.baseurl }}/assets/images/{{ sidebar.avatar }}" alt="{{ data.ui.profile_picture }}" />
     {% endif %}
 
     {% if sidebar.name %}
