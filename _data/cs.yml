@@ -50,7 +50,7 @@ tldr:
     title: Ve zkratce
     summary: |
       Stavím weby na **Drupalu** podle osvědčených postupů. Stojí na spolehlivých **CI/CD pipelines**, rychlých **bezpečnostních** aktualizacích
-      a automatických testech a chrání je granulární **cache**. Vedle toho se hodně věnuji **domácí automatizaci**, práci s **hardwarem** všeho druhu
+      a automatických testech a pomáhá jim granulární **cachování**. Vedle toho se hodně věnuji **domácí automatizaci**, práci s **hardwarem** všeho druhu
       (a jeho opravám), a to daleko za hranice **IoT**, a jako koníčku i **fyzické bezpečnosti**.
 
 career-profile:
@@ -72,6 +72,446 @@ career-profile:
       Poslední dobou také stavím nástroje pro AI agenty, které automatizují nudné části vývoje.
 
       Čtěte dál...
+
+education:
+    - degree: Bakalářský titul v oboru informatika
+      university: České vysoké učení technické v Praze
+      time: 2012
+      details: |
+        Fakulta jaderná a fyzikálně inženýrská, obor Inženýrská informatika
+          - [https://www.fjfi.cvut.cz](https://www.fjfi.cvut.cz)
+    - degree: Maturita
+      university: Střední průmyslová škola AGC a.s.
+      time: 2007
+      details: |
+        Informační technologie - aplikace osobních počítačů
+          - [https://www.skola-agc.cz](https://www.skola-agc.cz)
+
+experiences:
+    - role: Drupal vývojář, technický vedoucí a Updates Manager
+      time: 2014 - dosud
+      company: Morpht Pty. Ltd.
+      details: |
+        V [Morphtu](https://www.morpht.com) jsem za ta léta vystřídal řadu rolí. Začínal jsem jako Drupal vývojář a site builder,
+        napsal jsem svůj díl šablon a `HOOK_form_alter`ů, přesunul se k vývoji backendu a na mnoha projektech jsem byl technickým vedoucím.
+        Celkem jsem pracoval na více než 150 projektech, většinou pro australské státní instituce - viz [vybrané projekty](#references) níže.
+
+        - **Updates Manager** - řídím a koordinuji bezpečnostní aktualizace a údržbu všech projektů Morphtu: od roku 2015 zhruba 1 500
+          tiketů na více než 80 projektech, od bezpečnostních vydání jádra Drupalu po upgrady PHP, Node.js a Composeru.
+          Celý proces drží opakovatelný naše interní nástroje.
+        - **Řešení incidentů** - když spadne web nebo vyjde vysoce kritická bezpečnostní aktualizace, vyhodnotím situaci, naplánuji opravu,
+          rozdělím práci v týmu a koordinuji nasazení na všechny dotčené weby.
+        - **Upgrady a migrace** - upgrady z Drupalu 7 na 8/9/10/11, hromadné upgrady více webů, přesuny webů mezi
+          hostingy Acquia, Pantheon a GovCMS (Lagoon).
+        - **Integrace** - synchronizace s CRM, opakované platby a placený obsah, datové feedy a vyhledávání přes Solr.
+        - **Convivial** - dlouhodobě patřím k hlavním vývojářům drupalového produktu Morphtu a jeho edic pro GovCMS a Drupal CMS
+          (Drupal recipes, automatizace vydání, ukázkové weby).
+        - **Lokální prostředí** - starám se o naše vývojáře a o to, aby jim lokální prostředí vždy fungovala. Používáme
+          [Lando](https://lando.dev) a [DDEV](https://ddev.com) s vlastními nástroji, synchronizací a anonymizací dat a testy.
+        - **DevOps** - CI/CD v GitHub Actions, automatické certifikáty Let's Encrypt, vizuální regresní testy.
+        - **AI** - sémantické vyhledávání a chatbot na drupalovém webu, vývoj a code review s pomocí AI.
+        - **Koordinace týmu a mentoring** - každodenní stand-upy českého týmu, zaučování nových vývojářů a průběžná pomoc.
+    - role: Drupal vývojář
+      time: 2011 - 2014
+      company: PLAYzone s. r. o.
+      details: |
+        Hodně jsem se naučil díky práci ve skvělém týmu, code review, možnosti navrhovat architekturu řešení a sledovat, jak projekty rostou.
+        Pracoval jsem na intranetech, webech politických stran, zpravodajských webech, realitních portálech, webech akcí
+        s živým hodnocením a bodováním včetně dashboardů a digital signage a na řadě firemních prezentací.
+    - role: Drupal site builder
+      time: 2006 - 2011
+      company: Na volné noze
+      details: |
+        Měl jsem štěstí, že jsem si získal důvěru a skvělé reference mnoha klientů. Byla to strmá křivka učení: schůzky s klienty,
+        práce na webech a k tomu vedení malého týmu spolužáků, kteří mi pomáhali s designem a stavbou webů.
+        Začal jsem také spravovat svůj první server s [Aegirem](https://www.aegirproject.org), na kterém běžely weby všech klientů.
+
+projects:
+    title: Projekty
+    intro: >
+      Věci, které stavím ve volném čase. Většina z nich je open source.
+    assignments:
+      - title: Onewheel knowledge base
+        link: https://onewheel.klaska.net
+        tagline: "Dokumentace pro opravy Onewheelů v duchu „práva na opravu“, včetně popisu reverzního inženýrství firmwaru BMS."
+
+      - title: Onewheel PCBs
+        link: https://github.com/radimklaska/onewheel-pcb
+        tagline: "Open hardware desky pro opravy a diagnostiku baterií Onewheel, navržené v KiCadu."
+
+      - title: Owie Flashing Tool
+        link: https://owie-flashingtool.klaska.net
+        tagline: "Nahrání bateriového firmwaru Owie přímo z prohlížeče přes Web Serial."
+
+      - title: VESC Hub for Home Assistant
+        link: https://github.com/radimklaska/ha_veschub
+        tagline: "Integrace pro Home Assistant, která čte data o baterii z řídicích jednotek VESC."
+
+      - title: Drupal na Active24
+        link: https://github.com/radimklaska/active-drupal
+        tagline: "Nasazování Drupalu na hosting Active24 / Websupport přes GitHub Actions - náhledové prostředí pro každou větev, zálohy, obnova a synchronizace."
+
+      - title: Drupal.cz
+        link: https://www.drupal.cz
+        tagline: "Web české drupalové komunity - migrovaný z Drupalu 6."
+
+talks:
+    title: Přednášky, workshopy a akce
+    intro: >
+      Většina proběhla v češtině na drupalových setkáních v Praze (obvykle v Českém rozhlase) a na DrupalCampech.
+    items:
+      - date: 2023-10-11
+        title: Klíčové koncepty GovCMS, které stojí za to převzít
+        link: https://slides.com/radimklaska/govcms
+        event: Drupal setkání „Drupal a government“, Praha
+      - date: 2020-02-29
+        title: Drupal TL;DR - Silné stránky Drupalu (s Petrem Illkem)
+        link: https://wordpress.tv/2020/08/06/radim-klaska-silne-stranky-drupalu/
+        event: WordCamp Praha 2020 (video)
+      - date: 2020-02-29
+        title: Mapování mentorů na drupal.org
+        link: https://www.drupal.cz/clanky/drupal-setkani-29-2-v-praze
+        event: Drupal setkání, Praha
+      - date: 2019-09-27
+        title: F*ckUp Gracefully
+        link: https://slides.com/radimklaska/fckup
+        event: Drupal setkání „F*ckUpy“, Praha
+      - date: 2019-05-18
+        title: Workshop - První srážka s kódem
+        link: https://github.com/Drupalcz/workshop_2019-05_prvni_srazka_s_kodem
+        event: DrupalCamp CS 2019, Hustopeče
+      - date: 2019-02-08
+        title: Workshop - Composer a Git (s Martinem Klímou)
+        link: https://slides.com/radimklaska/composer
+        event: Školení Drupal.cz, Praha
+      - date: 2018-11-30
+        title: Workshop - První srážka s kódem (s Martinem Klímou)
+        link: https://www.slideshare.net/slideshow/workshop-2018-1130-pedstaven-drupalu-8/124622346
+        event: Drupal Global Training Days, Praha
+      - date: 2018-09-25
+        title: Úvod do Cypress.io
+        link: https://www.drupal.cz/clanky/drupal-setkani-25-9-v-praze
+        event: Drupal setkání, Praha
+      - date: 2018-03-12
+        title: Git pro děti od 4 let
+        link: https://slides.com/radimklaska/git
+        event: Drupal setkání a sprint, Praha
+      - date: 2016-09-14
+        title: Tipy a triky - best practices, deployment, testování
+        link: https://www.slideshare.net/slideshow/tipy-a-triky-best-practices-deployment-testovn/66055107
+        event: Drupal setkání, Praha
+      - date: 2016-05-28
+        title: BigPipe - What have I learned (anglicky)
+        link: https://www.slideshare.net/slideshow/drupal-bigpipe-what-have-i-learned/63373580
+        event: DrupalCamp CS 2016, Bratislava - také účast v panelu „Drupal in Slovakia and Czechia“
+      - date: 2016-04-26
+        title: Hacknutý Drupal web. A co teď?
+        link: https://www.slideshare.net/slideshow/hacknut-drupal-web-a-co-te/63374067
+        event: Drupal setkání, Praha
+      - date: 2016-02-17
+        title: Migrace v Drupalu 8
+        link: https://www.slideshare.net/slideshow/migrace-v-drupalu-8/63373794
+        event: Drupal setkání, Praha
+      - date: 2015-11-21
+        title: Celodenní školení - Drupal 8 pro začátečníky (s Petrem Illkem)
+        event: Drupal Global Training Days, ČVUT Děčín
+    organised_title: Akce, které jsem organizoval nebo pomáhal organizovat
+    organised:
+      - Pravidelná Drupal setkání a sprinty v Praze, 2015 - 2020, a online setkání a virtuální Drupal Pub, 2020 - 2021
+      - DrupalCamp CS 2015 (Bratislava, společně s drupal.sk) a 2019 (Hustopeče)
+      - Drupal Iron Camp 2016, Praha - organizační tým
+      - Oslava vydání Drupalu 8, Global Training Days, Global Contribution Weekend a Drupal Pub v Praze, Teplicích, Ústí nad Labem a na Moravě
+      - DrupalCon Praha 2022 - dobrovolník. Navštívené DrupalCony - Praha 2013, Amsterdam 2014, Barcelona 2015, Vídeň 2017, Praha 2022
+
+contributions:
+    title: Příspěvky do open source
+    intro: >
+      Na [drupal.org](https://www.drupal.org/u/radimklaska) od roku 2008 a na
+      [GitHubu](https://github.com/radimklaska) od roku 2011.
+    items:
+      - title: Projekty, do kterých jsem přispěl
+        details: |
+          - [Drupal obecně](https://www.drupal.org/u/radimklaska)
+          - [Sentry](https://www.drupal.org/project/sentry)
+          - [Disclaimer](https://www.drupal.org/project/disclaimer)
+          - [Let's Encrypt Challenge](https://www.drupal.org/project/letsencrypt_challenge)
+          - [Look](https://www.drupal.org/project/look)
+          - [Modifiers](https://www.drupal.org/project/modifiers)
+          - [Recombee](https://www.drupal.org/project/recombee)
+          - [jQuery Migrate 3.x](https://www.drupal.org/project/jquery_migrate)
+          - [Acquia BLT](https://github.com/acquia/blt)
+          - [GovCMS 8](https://github.com/govCMS/GovCMS8)
+          - [BOA / Aegir](https://github.com/omega8cc/boa)
+          - [Framework Computer inputmodule-rs](https://github.com/FrameworkComputer/inputmodule-rs)
+          - [Integrace Renogy pro Home Assistant](https://github.com/IAmTheMitchell/renogy-ha)
+      - title: Onewheel
+        details: |
+          - [Owie](https://github.com/radimklaska/owie) - firmware, který sedí mezi systémem správy baterie (BMS) Onewheelu
+            a řídicí jednotkou. Původní projekt je od roku 2023 tichý, takže jsem ho v podstatě převzal ve svém forku:
+            nové funkce, dokumentace protokolu BMS, CI buildy a vydání a [nástroj pro nahrání firmwaru](https://owie-flashingtool.klaska.net).
+          - [Reverzní inženýrství firmwaru BMS](https://onewheel.klaska.net/bms-firmware/) - dekompilovaný a zdokumentovaný
+            firmware systému správy baterie Onewheelu.
+
+skills:
+    title: Dovednosti
+
+    toolset:
+      - name: Ekosystém Drupalu
+        level: 98%
+
+      - name: Drupal backend
+        level: 90%
+
+      - name: Bezpečnost a správa aktualizací
+        level: 95%
+
+      - name: Git, CI/CD, automatizace
+        level: 99%
+
+      - name: Linux, CLI, Bash
+        level: 90%
+
+      - name: Řešení incidentů
+        level: 90%
+
+      - name: Hosting - Pantheon, Acquia, GovCMS, Cloudflare
+        level: 85%
+
+      - name: Koordinace týmu a mentoring
+        level: 80%
+
+      - name: Home Assistant, IoT, embedded
+        level: 90%
+
+      - name: AI agenti a nástroje
+        level: 95%
+
+      - name: Drupal frontend
+        level: 60%
+
+      - name: Design
+        level: 30%
+
+      - name: Sketch a Photoshop :)
+        level: 3%
+
+czda:
+    title: Asociace pro Drupal
+    intro: >
+      Asociace pro Drupal je nezisková organizace, která propaguje Drupal v České republice a podporuje stávající komunitu,
+      hlavně bezplatnými školeními, komunitními setkáními a většími akcemi, jako jsou DrupalCampy.
+    summary: |
+      <p>Jsem zakládajícím členem a předsedou Asociace pro Drupal. Snažím se místní komunitu znovu rozhýbat.
+      Všechny místní akce pořádáme společně, s nepostradatelnou pomocí mých přátel Mira, Martina a Petra.
+      Byl jsem také jedním z hlavních organizátorů akcí <a href="https://web.archive.org/web/20161127094918/http://www.drupalironcamp.com/" target="_blank" rel="noopener">Drupal Iron Camp</a>
+      a <a href="https://web.archive.org/web/20190826043131/https://drupalcs.camp/" target="_blank" rel="noopener">Drupal CS camp</a>
+      a jako dobrovolník jsem pomáhal na několika <a href="https://events.drupal.org/" target="_blank" rel="noopener">DrupalConech</a>.</p>
+      <p>Více informací: <a href="https://www.drupal.cz/assoc">https://www.drupal.cz/assoc</a></p>
+
+onewheel:
+    title: Reverzní inženýrství OneWheelů
+    intro: >
+      OneWheel XR je skvělé osobní elektrické vozítko, ale podpora ze strany výrobce je slabá.
+    summary: |
+      <p>Výrobce vnitřní části záměrně znepřehledňuje a uzamyká, aby zabránil neoriginálním úpravám, a odmítá
+      prodávat náhradní díly. Ten produkt mám rád a tahle omezení mi stála v cestě.
+      Podařilo se mi nashromáždit spoustu technických podrobností. Největší úspěch je pro mě vyčtení a dekompilace firmwaru BMS.
+      Nebyl jsem první, komu se to povedlo, ale přišel jsem na to sám a celý postup jsem zdokumentoval.</p>
+      <p>Jsem také jedním z mála lidí v Evropě, kteří umí OneWheely opravit.</p>
+      <p>Více najdete na mém webu: <a href="https://onewheel.klaska.net/">https://onewheel.klaska.net</a> (anglicky)</p>
+
+references:
+    title: Vybrané projekty v Morphtu
+    intro: >
+      Projekty, které Morpht veřejně prezentuje a na kterých jsem pracoval. Snímky webů jsou z listopadu 2026.
+    items:
+      - title: Australian Children's Education and Care Quality Authority
+        image: acecqa.jpg
+        my_role: "Vývoj a dlouhodobá podpora, 2017 - 2026, včetně přechodu na Drupal 11."
+        summary: >
+          Nový design webu a migrace obsahu ze staršího CMS. Přepracovaný import udržuje národní registr zhruba 16 000 schválených zařízení synchronizovaný s externím SOAP feedem, včetně opakování pokusů a detekce změn.
+        site: https://www.acecqa.gov.au/
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/acecqa
+          - title: Případová studie Drupal.org
+            link: https://new.drupal.org/case-study/australian-childrens-education-care-quality-authority-new-website
+
+      - title: NSW Trustee and Guardian (NSW Government)
+        image: nswtg.jpg
+        my_role: "Dlouhodobá podpora a aktualizace, 2020 - 2026, v roce 2024 i vývoj a úpravy šablon."
+        summary: >
+          Propojení Microsoft Dynamics CRM, rezervačního portálu, Google Maps a Drupalu. Dočasná výjezdní pracoviště se zadají jednou v CRM, na webu se objeví automaticky a lidé si najdou to nejbližší a rezervují si termín.
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/nsw-trustee-and-guardian
+          - title: Případová studie Drupal.org
+            link: https://new.drupal.org/case-study/nsw-trustee-and-guardian-systems-integration-for-pop-up-locations
+
+      - title: Attorney-General's Department
+        image: agd.jpg
+        my_role: "Vedení upgradu webů ministerstva na GovCMS na Drupal 10 (2023) a průběžná podpora, 2019 - 2026."
+        summary: >
+          Nový design hlavního webu ministerstva, jednoho z pěti jeho webů, které Morpht postavil na GovCMS. Zhruba 1 200 stránek a 6 000 publikací dostalo nové členění do sekcí a knihovny publikací s fasetovým filtrováním.
+        site: https://www.ag.gov.au/
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/attorney-generals-department
+          - title: Případová studie Drupal.org
+            link: https://new.drupal.org/case-study/attorney-generals-department-redesign-development-of-5-sites
+
+      - title: Medical Device Single Audit Program
+        image: mdsap.jpg
+        my_role: "Vývojář - přechod na GovCMS, vývoj a podpora, 2024 - 2026."
+        summary: >
+          Nová značka a web na GovCMS pro mezinárodní program auditů zdravotnických prostředků. Jádrem je knihovna dokumentů, ve které se dá hledat podle kategorie, procesu nebo typu.
+        award: Splash Awards 2026 - kategorie Design/UX
+        site: https://www.mdsap.global/
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/mdsap
+          - title: Případová studie Drupal.org
+            link: https://new.drupal.org/case-study/medical-device-single-audit-program-new-drupal-cms-site
+        credit: https://new.drupal.org/case-study/medical-device-single-audit-program-new-drupal-cms-site#:~:text=radimklaska
+
+      - title: Redfern Legal Centre
+        image: rlc.jpg
+        my_role: "Příprava platformy, upgrade na Drupal 10 a dlouhodobá podpora, 2021 - 2026."
+        summary: >
+          Přestavba webu komunitní právní poradny z Drupalu 7 na Drupal 9 s 1 700 migrovanými články a materiály, online formuláři pro nové klienty a přístupným designem, který zvládnou spravovat sami zaměstnanci.
+        award: Splash Awards 2023 - kategorie neziskových organizací
+        site: https://rlc.org.au/
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/redfern-legal-centre-rlc
+          - title: Případová studie Drupal.org
+            link: https://new.drupal.org/case-study/redfern-legal-centre-opening-the-digital-doors-drupalsouth-splash-awards-winner-2023
+
+      - title: GovFlix
+        client: Morpht (ukázka pro komunitu GovCMS)
+        image: govflix.jpg
+        my_role: "Vývojář - sémantické vyhledávání a chatbot s AI, import obsahu, aktualizace, 2024 - 2026."
+        summary: >
+          Videotéka pro tvůrce státních webů, která dokazuje, že personalizace funguje i na GovCMS SaaS: doporučování přes Recombee, sémantické vyhledávání a AI chatbot, který odpovídá z obsahu webu.
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/govflix
+          - title: Případová studie Drupal.org
+            link: https://new.drupal.org/case-study/govflix-content-recommendation-system
+        credit: https://new.drupal.org/case-study/govflix-content-recommendation-system#:~:text=radimklaska
+
+      - title: NSW Food Authority
+        image: foodauthority.jpg
+        my_role: "Příprava šablony při stavbě webu (2019), upgrady na Drupal 10 a 11 a podpora, 2019 - 2026."
+        summary: >
+          Migrace ze staršího CMS na GovCMS SaaS s designovým systémem NSW Design System. Externí datové feedy pohánějí veřejné registry a aktuální upozornění k oblastem sběru měkkýšů.
+        site: https://www.foodauthority.nsw.gov.au/
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/nsw-food-authority
+          - title: Případová studie Drupal.org
+            link: https://new.drupal.org/case-study/nsw-food-authority-migratation-to-govcms
+
+      - title: Paragraphs Demo
+        client: Morpht (ukázka)
+        image: paragraphs-demo.jpg
+        my_role: "Vývoj, 2016 - 2021; spolusprávce modulu Modifiers, který web předvádí."
+        summary: >
+          Ukázka skládání stránek z komponent pomocí Drupal Paragraphs a modulů, které Morpht zveřejnil, například Modifiers.
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/paragraphs-demo
+
+      - title: Australian Energy Regulator
+        image: aer.jpg
+        my_role: "Prostředí a nasazování přes CI při přechodu na GovCMS PaaS, 2022 - 2023, a pozdější aktualizace."
+        summary: >
+          Přestavba deset let starého webu na Drupalu 7 na GovCMS: zhruba 27 000 stránek a 42 000 dokumentů migrovaných bez ztráty dat, sloučení 32 starých typů obsahu a externí audit přístupnosti WCAG 2.1 AA.
+        site: https://www.aer.gov.au/
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/aer
+          - title: Případová studie Drupal.org
+            link: https://new.drupal.org/case-study/australian-energy-regulator-digital-transformation
+
+      - title: Independent Parliamentary Expenses Authority
+        image: ipea.jpg
+        my_role: "Vývojová prostředí, opravy importu dat a podpora, 2021 - 2026."
+        summary: >
+          Nový web, kde se čtvrtletní data s více než 30 000 záznamy o výdajích importují v jednom kroku a vytvoří stránky poslanců a senátorů i přehledy. Nahradil stovky ručně nahrávaných PDF.
+        site: https://www.ipea.gov.au/
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/ipea
+          - title: Případová studie Drupal.org
+            link: https://new.drupal.org/case-study/independent-parliamentary-expenses-authority-new-govcms-site
+
+      - title: Therapeutic Goods Administration
+        image: tga.jpg
+        my_role: "Příprava prostředí a import dat při stavbě webu, 2021 - 2022, později aktualizace."
+        summary: >
+          Technická přestavba webu s více než 5,5 milionu návštěvníků měsíčně: 95 000 záznamů registru jako prohledávatelné stránky a filtrované vyhledávání v bezpečnostních upozorněních, publikacích a 17 datových feedech.
+        site: https://www.tga.gov.au/
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/therapeutic-goods-administration
+          - title: Případová studie Drupal.org
+            link: https://new.drupal.org/case-study/therapeutic-goods-administration-digital-transformation
+
+      - title: Australian Air Force Cadets
+        image: aafc.jpg
+        my_role: "Příprava webu, upgrade na Drupal 10 a podpora, 2021 - 2026."
+        summary: >
+          Nový design webu vycházející z potřeb budoucích kadetů, rodičů a dobrovolníků, s vyhledávačem letek v Reactu a Google Maps napojeným na systémy AAFC.
+        site: https://www.airforcecadets.gov.au/
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/australian-air-force-cadets-aafc
+          - title: Případová studie Drupal.org
+            link: https://new.drupal.org/case-study/australian-airforce-cadets-creating-a-better-user-journey
+
+      - title: Reef Guardian Schools
+        client: Great Barrier Reef Marine Park Authority
+        image: rgs.jpg
+        my_role: "Migrace dat (školy, uživatelé a materiály) a příprava na Drupal 11, 2025."
+        summary: >
+          Přestavba a přesun z GovCMS PaaS na SaaS: 382 škol, více než 800 uživatelů a více než 150 materiálů migrovaných bez nutnosti nové registrace, k tomu knihovna materiálů pro učitele, mapa škol a online akční plány.
+        site: https://www.reefed.edu.au/
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/rgs
+          - title: Případová studie Drupal.org
+            link: https://new.drupal.org/case-study/reef-guardian-school-govcms-saas-redevelopment
+        credit: https://new.drupal.org/case-study/reef-guardian-school-govcms-saas-redevelopment#:~:text=radimklaska
+
+      - title: GreenPower renewable energy program
+        image: greenpower.jpg
+        my_role: "Build pipeline, 2020."
+        summary: >
+          Přestavba webu s vyhledávačem výroben energie v Reactu a Google Maps, adresářem více než 400 akreditovaných dodavatelů a kalkulačkou kompenzace spotřeby energie.
+        site: https://www.greenpower.gov.au/
+        sources:
+          - title: Případová studie Morpht
+            link: https://www.morpht.com/work/greenpower
+          - title: Případová studie Drupal.org
+            link: https://new.drupal.org/case-study/greenpower-energy-generators-locator
+        credit: https://new.drupal.org/case-study/greenpower-energy-generators-locator#:~:text=radimklaska
+
+    others_intro: >
+      Podílel jsem se i na těchto projektech, hlavně na upgradech Drupalu a bezpečnostních aktualizacích:
+    others:
+      - title: National Office for Child Safety
+        note: koordinace upgradu na Drupal 10 (2023)
+        link: https://new.drupal.org/case-study/national-office-for-child-safety-visual-and-ia-uplift-drupalsouth-splash-awards-winner-2024
+      - title: Australian Financial Security Authority and Personal Property Securities Register
+        note: koordinace upgradu na Drupal 10 (2023)
+        link: https://www.morpht.com/work/afsa
+      - title: Australian Skills Quality Authority
+        note: vylepšení vyhledávání a nasazení nového vzhledu (2019 - 2021)
+        link: https://new.drupal.org/case-study/australian-skills-quality-authority-new-site-on-govcms
+      - title: Australian Hydrographic Office
+        note: bezpečnostní aktualizace (2026)
+        link: https://new.drupal.org/case-study/new-resources-library-for-australian-hydrographic-office
 
 footer: >
   <i class="fas fa-cookie-bite"></i> Žádné cookies! <a href="https://www.youtube.com/watch?v=gYwf_HvnBhA" target="_blank">Může obsahovat stopy ořechů.</a> | i<sup>2</sup> keeping it real | Design: <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>

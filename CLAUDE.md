@@ -36,7 +36,8 @@ Key gems managed via `Gemfile`:
 radimklaska.github.io/
 ├── _config.yml              # Jekyll site configuration
 ├── _data/
-│   └── data.yml            # ALL content data (profile, experience, skills, etc.)
+│   ├── data.yml            # ALL content data (profile, experience, skills, etc.)
+│   └── cs.yml              # Czech copy of the front page content (/cz/)
 ├── _includes/              # Reusable HTML components
 │   ├── sidebar.html        # Left sidebar with profile info
 │   ├── tldr.html           # TL;DR summary above the profile
@@ -110,6 +111,11 @@ radimklaska.github.io/
 - Contact information
 - Sidebar configuration
 
+**Czech front page:** `/cz/` (`cz/index.html`, `lang: cs`) renders the same templates from `_data/cs.yml`, which mirrors the
+structure of `data.yml`. When a fact changes in `data.yml`, change it in `cs.yml` too. Template labels are under `ui:` in both
+files. Templates read content from `data` (set by `_includes/locale.html`), never from `site.data.data` directly. The flag
+switcher shows only on pages with `translations:` in their front matter; other pages are English only.
+
 **Pattern:**
 ```yaml
 sidebar:
@@ -131,14 +137,14 @@ experiences:
 
 Sections are componentized in `_includes/` and assembled in `index.html`:
 - Each include file is self-contained and data-driven
-- Includes read from `site.data.data.*` via Liquid templates
+- Includes read from `data.*` (the page language's content file) via Liquid templates
 - Conditional rendering based on data presence
 
-**Pattern in `index.html`:**
+**Pattern in `_includes/home.html`** (included by `index.html` and `cz/index.html`):
 ```liquid
 {% include tldr.html %}
 {% include career-profile.html %}
-{% unless site.data.data.sidebar.education %}
+{% unless data.sidebar.education %}
   {% include education.html %}
 {% endunless %}
 {% include experiences.html %}
@@ -213,7 +219,7 @@ The site has two custom sections as examples:
 **To add a new custom section:**
 1. Create new file in `_includes/your-section.html`
 2. Follow the existing pattern with section classes
-3. Add `{% include your-section.html %}` to `index.html`
+3. Add `{% include your-section.html %}` to `_includes/home.html`
 4. Optionally add data to `_data/data.yml` if section is data-driven
 
 ## Deployment Process
@@ -420,7 +426,7 @@ bundle exec jekyll build --verbose
 1. Check YAML syntax in `_data/data.yml` (indentation is critical)
 2. Restart Jekyll server (`Ctrl+C`, then `bundle exec jekyll serve`)
 3. Hard refresh browser (`Cmd+Shift+R` or `Ctrl+Shift+R`)
-4. Verify include is added to `index.html`
+4. Verify include is added to `_includes/home.html`
 
 ## AI Assistant Guidelines
 
@@ -520,19 +526,19 @@ The site has two custom sections demonstrating the pattern for adding personaliz
 - **File:** `_includes/czda.html`
 - **Purpose:** Showcase community leadership
 - **Pattern:** Custom HTML/Liquid with image and description
-- **Activated:** Included in `index.html`
+- **Activated:** Included in `_includes/home.html`
 
 ### OneWheel Reverse Engineering Section
 - **File:** `_includes/onewheel.html`
 - **Purpose:** Highlight technical hobby/side project
 - **Pattern:** Similar to CZDA, demonstrates personal interests
-- **Activated:** Included in `index.html`
+- **Activated:** Included in `_includes/home.html`
 
 **To create similar sections:**
 1. Copy one of these files as a template
-2. Modify content (can reference `site.data.data.*` if needed)
+2. Modify content (can reference `data.*` if needed)
 3. Add image to `assets/images/`
-4. Include in `index.html` at desired position
+4. Include in `_includes/home.html` at desired position
 
 ## Version History
 
